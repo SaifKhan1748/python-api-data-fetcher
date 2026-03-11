@@ -1,0 +1,39 @@
+id: 1
+Name: Google Pixel 6 Pro
+Features: {'color': 'Cloudy White', 'capacity': '128 GB'}
+id: 2
+Name: Apple iPhone 12 Mini, 256GB, Blue
+Features: None
+id: 3
+Name: Apple iPhone 12 Pro Max
+Features: {'color': 'Cloudy White', 'capacity GB': 512}
+id: 4
+Name: Apple iPhone 11, 64GB
+Features: {'price': 389.99, 'color': 'Purple'}
+id: 5
+Name: Samsung Galaxy Z Fold2
+Features: {'price': 689.99, 'color': 'Brown'}
+id: 6
+Name: Apple AirPods
+Features: {'generation': '3rd', 'price': 120}
+id: 7
+Name: Apple MacBook Pro 16
+Features: {'year': 2019, 'price': 1849.99, 'CPU model': 'Intel Core i9', 'Hard disk size': '1 TB'}
+id: 8
+Name: Apple Watch Series 8
+Features: {'Strap Colour': 'Elderberry', 'Case Size': '41mm'}
+id: 9
+Name: Beats Studio3 Wireless
+Features: {'Color': 'Red', 'Description': 'High-performance wireless noise cancelling headphones'}
+id: 10
+Name: Apple iPad Mini 5th Gen
+Features: {'Capacity': '64 GB', 'Screen size': 7.9}
+id: 11
+Name: Apple iPad Mini 5th Gen
+Features: {'Capacity': '254 GB', 'Screen size': 7.9}
+id: 12
+Name: Apple iPad Air
+Features: {'Generation': '4th', 'Price': '419.99', 'Capacity': '64 GB'}
+id: 13
+Name: Apple iPad Air
+Features: {'Generation': '4th', 'Price': '519.99', 'Capacity': '256 GB'}
